@@ -31,31 +31,31 @@ ProjectName.sln
 |           └──CustomWebresource.js
 ├──Plugins.csproj
 |  ├──Bases
-|  |  PluginBase.cs
+|  |  └──PluginBase.cs
 |  ├──Core
 |  |  ├──Helpers
-|  |  |  ├──StringHelper.cs
+|  |  |  ├──(link)StringHelper.cs
 |  |  └──Managers
-|  |     ├──AccountManager.cs
-|  |     └──ContactManager.cs
+|  |     ├──(link)AccountManager.cs
+|  |     └──(link)ContactManager.cs
 |  ├──Entities
-|  |  ├──Actions.cs
-|  |  ├──Entities.cs
-|  |  └──OptionSets.cs
+|  |  ├──(link)Actions.cs
+|  |  ├──(link)Entities.cs
+|  |  └──(link)OptionSets.cs
 |  ├──AccountPreOperationUpdate.cs
 |  └──ContactPostOperationCreate.cs
-├──Workflows.csproj
+└──Workflows.csproj
    ├──Bases
-   |  WorkflowActivityBase.cs
+   |  └──WorkflowActivityBase.cs
    ├──Core
    |  ├──Helpers
-   |  |  └──StringHelper.cs
+   |  |  └──(link)StringHelper.cs
    |  └──Managers
-   |     ├──AccountManager.cs
-   |     └──ContactManager.cs
+   |     ├──(link)AccountManager.cs
+   |     └──(link)ContactManager.cs
    ├──Entities
-   |  ├──Actions.cs
-   |  ├──Entities.cs
-   |  └──OptionSets.cs
+   |  ├──(link)Actions.cs
+   |  ├──(link)Entities.cs
+   |  └──(link)OptionSets.cs
    └──SendEmailWorkflowActivity.cs
 ```
