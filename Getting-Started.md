@@ -4,7 +4,7 @@ Working with Dynamics 365 (or CRM as previously referred to) Customization has a
 ## Project Setup
 **The first section is optional but recommended.**
 Any project structure should be supported by the extension, but the following steps are some tips into a project structure that has worked well for a few years now.
-To create a project structure that has some meaning start of sperating projects into component types rather than functional chunks.
+To create a project structure that has some meaning, start by sperating projects into component types rather than functional chunks.
 
 ```
 ProjectName.sln
