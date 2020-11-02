@@ -98,5 +98,5 @@ This retrieves all the files, writes them locally and updates the cds-webresourc
 
 ### Spkl
 Please refer to the [spkl setup guide](https://github.com/scottdurow/SparkleXrm/wiki/spkl) and videos to setup the project.
-Once set up the only thing to do is enable the `cha0s2nd-vscode-cds.solution.folder` setting.
+Once set up the only thing to do is enable the `cha0s2nd-vscode-cds.spkl.enabled` setting.
 If you have an existing project migrating onto the extension, enable the `cha0s2nd-vscode-cds.spkl.useCachedConnections` setting to reuse the old connections.
