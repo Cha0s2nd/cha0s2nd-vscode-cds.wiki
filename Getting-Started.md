@@ -6,56 +6,56 @@ To create a project structure that has some meaning start of sperating projects 
 
 ```
 ProjectName.sln
-+--Core.csproj
-|  +--Helpers
-|  |  +--StringHelper.cs
-|  +--Managers
-|  |  +--AccountManager.cs
-|  |  +--ContactManager.cs
-+--Entities.csproj
-|  +--Actions.cs
-|  +--Entities.cs
-|  +--OptionSets.cs
-+--Package.csproj
-|  +--Solution
-|  |  +--CRMSolutionUniquename
-|  |  |  +--<exported files>
-|  +--WebResources
-|  |  +--new_
-|  |  |  +--Html
-|  |  |  |  +--CustomWebresource.html
-|  |  |  +--Images
-|  |  |  |  +--Icons
-|  |  |  |  |  +--CustomWebresourceIcon.svg
-|  |  |  +--Script
-|  |  |  |  +--CustomWebresource.js
-+--Plugins.csproj
-|  +--Bases
+├──Core.csproj
+|  └──Helpers
+|  |  └──StringHelper.cs
+|  └──Managers
+|     ├──AccountManager.cs
+|     └──ContactManager.cs
+├──Entities.csproj
+|  ├──Actions.cs
+|  ├──Entities.cs
+|  └──OptionSets.cs
+├──Package.csproj
+|  ├──Solution
+|  |  ├──CRMSolutionUniquename
+|  |  |  └──<exported files>
+|  └──WebResources
+|     ├──new_
+|        ├──Html
+|        |  └──CustomWebresource.html
+|        ├──Images
+|        |  ├──Icons
+|        |  |  └──CustomWebresourceIcon.svg
+|        └──Script
+|           └──CustomWebresource.js
+├──Plugins.csproj
+|  ├──Bases
 |  |  PluginBase.cs
-|  +--Core
-|  |  +--Helpers
-|  |  |  +--StringHelper.cs
-|  |  +--Managers
-|  |  |  +--AccountManager.cs
-|  |  |  +--ContactManager.cs
-|  +--Entities
-|  |  +--Actions.cs
-|  |  +--Entities.cs
-|  |  +--OptionSets.cs
-|  +--AccountPreOperationUpdate.cs
-|  +--ContactPostOperationCreate.cs
-+--Workflows.csproj
-|  +--Bases
-|  |  WorkflowActivityBase.cs
-|  +--Core
-|  |  +--Helpers
-|  |  |  +--StringHelper.cs
-|  |  +--Managers
-|  |  |  +--AccountManager.cs
-|  |  |  +--ContactManager.cs
-|  +--Entities
-|  |  +--Actions.cs
-|  |  +--Entities.cs
-|  |  +--OptionSets.cs
-|  +--SendEmailWorkflowActivity.cs
+|  ├──Core
+|  |  ├──Helpers
+|  |  |  ├──StringHelper.cs
+|  |  └──Managers
+|  |     ├──AccountManager.cs
+|  |     └──ContactManager.cs
+|  ├──Entities
+|  |  ├──Actions.cs
+|  |  ├──Entities.cs
+|  |  └──OptionSets.cs
+|  ├──AccountPreOperationUpdate.cs
+|  └──ContactPostOperationCreate.cs
+├──Workflows.csproj
+   ├──Bases
+   |  WorkflowActivityBase.cs
+   ├──Core
+   |  ├──Helpers
+   |  |  └──StringHelper.cs
+   |  └──Managers
+   |     ├──AccountManager.cs
+   |     └──ContactManager.cs
+   ├──Entities
+   |  ├──Actions.cs
+   |  ├──Entities.cs
+   |  └──OptionSets.cs
+   └──SendEmailWorkflowActivity.cs
 ```
