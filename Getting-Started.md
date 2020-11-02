@@ -95,3 +95,8 @@ For above this will be `Package/WebResources`.
 Every time a web resource is opened in the web resources folder the metadata (Display Name, Unique Name and Description) is auto populated and saved in the cds-webresource.json file kept in the automatically generated .vscode folder.
 To populate all the metadata of all the files and ensure the project has the latest files currently in the system use the **Download and Map** command.
 This retrieves all the files, writes them locally and updates the cds-webresource.json file.
+
+### Spkl
+Please refer to the [spkl setup guide](https://github.com/scottdurow/SparkleXrm/wiki/spkl) and videos to setup the project.
+Once set up the only thing to do is enable the `cha0s2nd-vscode-cds.solution.folder` setting.
+If you have an existing project migrating onto the extension, enable the `cha0s2nd-vscode-cds.spkl.useCachedConnections` setting to reuse the old connections.
