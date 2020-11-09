@@ -84,10 +84,6 @@ First thing to do is update the `cha0s2nd-vscode-cds.solution.folder` setting to
 For above this will be `Package/Solution`.
 The `cha0s2nd-vscode-cds.solution.folder` setting is optional since the file will be temporary, but the same applies as the export folder.
 
-In order to obtain the dependancies required for solution import and export the following is required.
-A project needs to have the [Microsoft.CrmSdk.CoreTools](https://www.nuget.org/packages/microsoft.crmsdk.coretools) nuget package installed. (The Package.csproj above is a good candidate).
-Or you need to obtain the SolutionPackager.exe manually and keep the files somewhere in the solution structure.
-
 ### Web resouces
 Same as Solutions the start is to update the `cha0s2nd-vscode-cds.webresources.folder` setting to the folder that should contain all the web resource in the Dynamics solution. This is relative to the workspace or root folder.
 For above this will be `Package/WebResources`.
