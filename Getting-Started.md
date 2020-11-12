@@ -67,7 +67,7 @@ ProjectName.sln
    └──SendEmailWorkflowActivity.cs
 ```
 
-**Note the file with the prefix (link), plugins are required to be sandboxed when using 365 online, 3rd party assemblies references are not allowed. Do not reference the Core and Entities projects, reference the files as links.**
+**Note the file with the prefix (link), plugins are required to be sandboxed when using 365 Online, 3rd party assemblies references are not allowed. Do not reference the Core and Entities projects, reference the files as links.**
 
 To explain the structure in short:
 * **Core.csproj** contains all the business logic, broken down into managers by entity, any helpers and extension methods. AccountMananger containing something like AddDefaultAddressToAccount called from the PreOperationCreate plugin and helpers like CombineAddressInto1Line in StringHelper.cs
