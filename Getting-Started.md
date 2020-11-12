@@ -85,10 +85,10 @@ For above this will be `Package/Solution`.
 The `cha0s2nd-vscode-cds.solution.folder` setting is optional since the file will be temporary, but the same applies as the export folder.
 
 ### Early-bound
-First thing to do would be to update the paths to use for the generated files:
-`cha0s2nd-vscode-cds.earlybound.actionFilename`: This is for the actions in above example this would be 'Entities/Actions.cs'
-`cha0s2nd-vscode-cds.earlybound.entityFilename`: This is for the actions in above example this would be 'Entities/Entities.cs'
-`cha0s2nd-vscode-cds.earlybound.optionSetFilename`: This is for the actions in above example this would be 'Entities/OptionSets.cs'
+First thing to do would be to update the paths to use for the generated files:<br>
+`cha0s2nd-vscode-cds.earlybound.actionFilename`: This is for the actions in above example this would be 'Entities/Actions.cs'<br>
+`cha0s2nd-vscode-cds.earlybound.entityFilename`: This is for the actions in above example this would be 'Entities/Entities.cs'<br>
+`cha0s2nd-vscode-cds.earlybound.optionSetFilename`: This is for the actions in above example this would be 'Entities/OptionSets.cs'<br>
 Once these are set up the command should be usable. Note that if you use the old .Net style projects, after the files are generated they need to be added to the project manually.
 
 ### Web resources
