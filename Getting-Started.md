@@ -84,13 +84,24 @@ First thing to do is update the `cha0s2nd-vscode-cds.solution.folder` setting to
 For above this will be `Package/Solution`.
 The `cha0s2nd-vscode-cds.solution.folder` setting is optional since the file will be temporary, but the same applies as the export folder.
 
-### Web resouces
+### Early-bound
+First thing to do would be to update the paths to use for the generated files:
+`cha0s2nd-vscode-cds.earlybound.actionFilename`: This is for the actions in above example this would be 'Entities/Actions.cs'
+`cha0s2nd-vscode-cds.earlybound.entityFilename`: This is for the actions in above example this would be 'Entities/Entities.cs'
+`cha0s2nd-vscode-cds.earlybound.optionSetFilename`: This is for the actions in above example this would be 'Entities/OptionSets.cs'
+Once these are set up the command should be usable. Note that if you use the old .Net style projects, after the files are generated they need to be added to the project manually.
+
+### Web resources
 Same as Solutions the start is to update the `cha0s2nd-vscode-cds.webresources.folder` setting to the folder that should contain all the web resource in the Dynamics solution. This is relative to the workspace or root folder.
 For above this will be `Package/WebResources`.
 
 Every time a web resource is opened in the web resources folder the metadata (Display Name, Unique Name and Description) is auto populated and saved in the cds-webresource.json file kept in the automatically generated .vscode folder.
 To populate all the metadata of all the files and ensure the project has the latest files currently in the system use the **Download and Map** command.
 This retrieves all the files, writes them locally and updates the cds-webresource.json file.
+
+**The auto populate only works with web resource in the folder set up in settings.**
+
+Files outside the folder in settings can be added manually and the Metadata CodeLens will show up for the files. This means they will be set up for deployment. Please note that the "file" property will still be relative to the folder in settings.
 
 ### Spkl
 Please refer to the [spkl setup guide](https://github.com/scottdurow/SparkleXrm/wiki/spkl) and videos to setup the project.
