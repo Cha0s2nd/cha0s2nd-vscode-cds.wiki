@@ -99,7 +99,7 @@ Every time a web resource is opened in the web resources folder the metadata (Di
 To populate all the metadata of all the files and ensure the project has the latest files currently in the system use the **Download and Map** command.
 This retrieves all the files, writes them locally and updates the cds-webresource.json file.
 
-**The auto populate only works with web resource in the folder set up in settings.**
+**The auto populate only works with web resources in the folder set up in settings.**
 
 Files outside the folder in settings can be added manually and the Metadata CodeLens will show up for the files. This means they will be set up for deployment. Please note that the "file" property will still be relative to the folder in settings.
 
